@@ -7,4 +7,4 @@ Architectures: iphoneos-arm64
 Components: main
 Description: Unsigned metadata-only test feed. Never use for package installation.
 SHA256:
- ef47a49374bdae94ecac3ab060d5ac2dad5111ee82859ee12c3f2d512ecdb1da 409 main/binary-iphoneos-arm64/Packages
+ 674b3ee41ec45696de862ad0bb8a55831baf2f4ea124ce391e053d75a1fb43b6 246 main/binary-iphoneos-arm64/Packages

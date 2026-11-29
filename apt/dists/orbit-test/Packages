@@ -1,0 +1,8 @@
+Package: orbit-repo-probe
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: ORBIT Test Lab <noreply@example.invalid>
+Description: Harmless metadata-only repository integration probe for ORBIT testing.
+Section: Utilities
+Priority: optional
+

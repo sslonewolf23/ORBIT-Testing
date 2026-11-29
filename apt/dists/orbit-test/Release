@@ -1,0 +1,10 @@
+Origin: ORBIT Test Lab
+Label: ORBIT Isolated Test Feed
+Suite: orbit-test
+Codename: orbit-test
+Date: Sat, 28 Nov 2026 00:00:00 UTC
+Architectures: iphoneos-arm64
+Components: main
+Description: Unsigned metadata-only test feed. Never use for package installation.
+SHA256:
+ ef47a49374bdae94ecac3ab060d5ac2dad5111ee82859ee12c3f2d512ecdb1da 409 main/binary-iphoneos-arm64/Packages
